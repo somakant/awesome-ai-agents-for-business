@@ -58,6 +58,8 @@ Pick one stack, run it for 30 days, measure one number. Adding tools is easy; ad
 - [Cal.com](https://github.com/calcom/cal.com) — Scheduling infrastructure: booking pages, routing forms and calendar sync.
 - [Agent Command Centre](https://github.com/somakant/agent-command-centre) — Blueprint for running a small team of scheduled AI agents (research, outreach, content, inbox) with a human approval gate on everything outbound.
 
+- [FairValid](https://fairvalid.com) (freemium) — Verify email lists and find selected B2B contacts, with 300 shared free monthly credits and an account required.
+
 ## Marketing and content
 
 - [Mautic](https://github.com/mautic/mautic) — Marketing automation: segments, campaigns, email and landing pages.
