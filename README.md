@@ -109,6 +109,7 @@ Pick one stack, run it for 30 days, measure one number. Adding tools is easy; ad
 - [Langfuse](https://github.com/langfuse/langfuse) — Tracing, evaluation and prompt management: see what every AI conversation actually did.
 - [Promptfoo](https://github.com/promptfoo/promptfoo) — Test prompts and agents, and red-team them before customers do.
 - [Guardrails](https://github.com/guardrails-ai/guardrails) — Validate and structure LLM outputs.
+- [Agent Barn](https://github.com/aai-labs/agent-barn) — Open-source control plane where your team talks to agents in Slack, Teams, Telegram, Discord or email, and every conversation, tool call, log and cost is recorded.
 
 ## Run models yourself
 
@@ -139,3 +140,4 @@ Curated by [SK Pokhrel](https://www.linkedin.com/in/somakant), 20+ years in oper
 ## License
 
 [![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/) To the extent possible under law, the author has waived all copyright to this list.
+
