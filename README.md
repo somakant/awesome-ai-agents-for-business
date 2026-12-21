@@ -65,6 +65,7 @@ Pick one stack, run it for 30 days, measure one number. Adding tools is easy; ad
 - [Postiz](https://github.com/gitroomhq/postiz-app) — Social media scheduling across many platforms.
 - [Umami](https://github.com/umami-software/umami) — Privacy-friendly website analytics.
 - [Plausible](https://github.com/plausible/analytics) — Simple, cookie-free website analytics.
+- [Nexior](https://github.com/AceDataCloud/Nexior) — Self-hostable workspace for a marketing team to create branded images and video drafts, with generation charged through the Ace Data Cloud API.
 
 ## Operations and back office
 
