@@ -37,6 +37,7 @@ Pick one stack, run it for 30 days, measure one number. Adding tools is easy; ad
 ## Customer support and front desk
 
 - [Chatwoot](https://github.com/chatwoot/chatwoot) — Omnichannel support inbox (web chat, WhatsApp, email, social) with bots and human agents in one place.
+ - [FeedLog](https://feedlog.ai/) - Open-source AI customer support platform that answers questions inside your product, hands unresolved chats to a shared inbox, and captures feature requests from support conversations. Available as a hosted service or self-hosted.
 - [WhatsApp AI Front Desk](https://github.com/somakant/whatsapp-ai-front-desk) — Answers WhatsApp and web chat from your own FAQs and hands off to a person for complaints, refunds and unknown questions. Works with or without an AI key.
 - [Rasa](https://github.com/RasaHQ/rasa) — Framework for building conversational assistants with full control over dialogue and data.
 - [Botpress](https://github.com/botpress/botpress) — Platform for building and deploying chatbots and AI agents across channels.
