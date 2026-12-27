@@ -65,6 +65,7 @@ Pick one stack, run it for 30 days, measure one number. Adding tools is easy; ad
 - [Postiz](https://github.com/gitroomhq/postiz-app) — Social media scheduling across many platforms.
 - [Umami](https://github.com/umami-software/umami) — Privacy-friendly website analytics.
 - [Plausible](https://github.com/plausible/analytics) — Simple, cookie-free website analytics.
+- [Sofia MCP](https://www.sofia-post.com/en/ai-agents) (freemium) — Lets a marketing team draft social posts, select media and schedule publication through an AI assistant.
 
 ## Operations and back office
 
