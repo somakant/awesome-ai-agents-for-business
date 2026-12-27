@@ -42,6 +42,7 @@ Pick one stack, run it for 30 days, measure one number. Adding tools is easy; ad
 - [Botpress](https://github.com/botpress/botpress) — Platform for building and deploying chatbots and AI agents across channels.
 - [Typebot](https://github.com/baptisteArno/typebot.io) — Visual chatbot builder for forms, qualification and support flows; embeds on any site.
 - [Zammad](https://github.com/zammad/zammad) — Helpdesk and ticketing system for support teams.
+- [Mary4Beauty Agent Skill](https://github.com/Mary4Beauty/mary4beauty-skills) — Helps front-desk teams use a web-capable coding assistant to check a salon’s published treatment details and prices and share its booking link.
 
 ## Contact centre and voice
 
