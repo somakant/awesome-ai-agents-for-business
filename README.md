@@ -57,6 +57,7 @@ Pick one stack, run it for 30 days, measure one number. Adding tools is easy; ad
 - [EspoCRM](https://github.com/espocrm/espocrm) — Lightweight CRM for small and mid-size teams.
 - [Cal.com](https://github.com/calcom/cal.com) — Scheduling infrastructure: booking pages, routing forms and calendar sync.
 - [Agent Command Centre](https://github.com/somakant/agent-command-centre) — Blueprint for running a small team of scheduled AI agents (research, outreach, content, inbox) with a human approval gate on everything outbound.
+- [Leadsets](https://www.leadsets.ai/) — Unlimited B2B Contact Data for AI Agents, Starting from $29/mo (paid plans; fair-use rate limits apply). (freemium)
 
 ## Marketing and content
 
